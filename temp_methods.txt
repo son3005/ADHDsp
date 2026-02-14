@@ -1,0 +1,71 @@
+    private void setupRecurringOptions() {
+        // Setup spinner adapter
+        ArrayAdapter<CharSequence> adapter = ArrayAdapter.createFromResource(
+            this,
+            R.array.repeat_options,
+            android.R.layout.simple_spinner_item
+        );
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        spinnerRepeat.setAdapter(adapter);
+        
+        // Listen for selection changes
+        spinnerRepeat.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
+            @Override
+            public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
+                // Position 4 = "Tùy chỉnh"
+                if (position == 4) {
+                    layoutCustomRepeat.setVisibility(View.VISIBLE);
+                } else {
+                    layoutCustomRepeat.setVisibility(View.GONE);
+                }
+            }
+            
+            @Override
+            public void onNothingSelected(AdapterView<?> parent) {
+                layoutCustomRepeat.setVisibility(View.GONE);
+            }
+        });
+    }
+    
+    private void setAllDayTimes() {
+        Calendar start = Calendar.getInstance();
+        start.setTimeInMillis(startDateTime);
+        start.set(Calendar.HOUR_OF_DAY, 0);
+        start.set(Calendar.MINUTE, 0);
+        start.set(Calendar.SECOND, 0);
+        startDateTime = start.getTimeInMillis();
+        
+        Calendar end = Calendar.getInstance();
+        end.setTimeInMillis(startDateTime);
+        end.set(Calendar.HOUR_OF_DAY, 23);
+        end.set(Calendar.MINUTE, 59);
+        end.set(Calendar.SECOND, 59);
+        endDateTime = end.getTimeInMillis();
+    }
+    
+    private String getRepeatType() {
+        int position = spinnerRepeat.getSelectedItemPosition();
+        switch (position) {
+            case 0: return "ONCE";
+            case 1: return "DAILY";
+            case 2: return "WEEKLY";
+            case 3: return "MONTHLY";
+            case 4: return "CUSTOM";
+            default: return "ONCE";
+        }
+    }
+    
+    private int getRepeatInterval() {
+        if ("CUSTOM".equals(getRepeatType())) {
+            String intervalStr = etRepeatInterval.getText().toString().trim();
+            if (!TextUtils.isEmpty(intervalStr)) {
+                try {
+                    return Integer.parseInt(intervalStr);
+                } catch (NumberFormatException e) {
+                    return 1;
+                }
+            }
+            return 1;
+        }
+        return 0;
+    }

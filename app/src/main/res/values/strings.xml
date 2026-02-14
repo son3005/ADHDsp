@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">ADHD Focus Quest</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_info">Thông tin</string>
+    <string name="nav_manage">Quản lý</string>
+    <string name="nav_penalties">Penalties</string>
+    <string name="nav_stats">Thống kê</string>
+    <string name="nav_add">Thêm</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_settings">Cài đặt</string>
+    
+    <!-- Common Actions -->
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Huỷ</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_edit">Chỉnh sửa</string>
+    <string name="action_complete">Hoàn thành</string>
+    
+    <!-- Task Management -->
+    <string name="task_title_hint">Tên nhiệm vụ</string>
+    <string name="task_description_hint">Mô tả chi tiết (không bắt buộc)</string>
+    <string name="task_exp_reward">Phần thưởng EXP</string>
+    <string name="task_priority">Độ ưu tiên</string>
+    <string name="task_category">Danh mục</string>
+    
+    <!-- Priority Levels -->
+    <string name="priority_high">Cao</string>
+    <string name="priority_medium">Trung bình</string>
+    <string name="priority_low">Thấp</string>
+    
+    <!-- Repeat Types -->
+    <string name="repeat_once">Một lần</string>
+    <string name="repeat_daily">Hằng ngày</string>
+    <string name="repeat_weekly">Hằng tuần</string>
+    <string name="repeat_monthly">Hằng tháng</string>
+    <string name="repeat_yearly">Hằng năm</string>
+    <string name="repeat_custom">Tùy chỉnh</string>
+    
+    <!-- Gamification -->
+    <string name="level_label">Cấp độ</string>
+    <string name="exp_label">EXP</string>
+    <string name="streak_label">Streak</string>
+    <string name="current_streak">Streak hiện tại</string>
+    <string name="best_streak">Streak tốt nhất</string>
+    
+    <!-- Level Names -->
+    <string name="level_1_name">Lạc Lối</string>
+    <string name="level_2_name">Tìm Đường</string>
+    <string name="level_3_name">Khởi Động</string>
+    <string name="level_4_name">Tập Trung</string>
+    <string name="level_5_name">Siêu Tập Trung</string>
+    <string name="level_6_name">Chuyên Gia</string>
+    <string name="level_7_name">Bậc Thầy</string>
+    <string name="level_8_name">Huyền Thoại</string>
+    
+    <!-- Messages -->
+    <string name="task_completed_message">Hoàn thành! Bạn nhận được %1$d EXP</string>
+    <string name="level_up_message">Chúc mừng! Bạn đã lên cấp %1$d</string>
+    <string name="daily_goal_achieved">Tuyệt vời! Bạn đã đạt mục tiêu hôm nay</string>
+    <string name="daily_goal_failed">Tiếc quá! Bạn chưa đạt mục tiêu hôm nay</string>
+    
+    <!-- Errors -->
+    <string name="error_empty_title">Vui lòng nhập tên nhiệm vụ</string>
+    <string name="error_invalid_time">Thời gian không hợp lệ</string>
+    <string name="error_insufficient_exp">Không đủ EXP để mua phần thưởng này</string>
+    
+    <!-- All-Day & Recurring -->
+    <string name="all_day">Cả ngày</string>
+    <string name="repeat_label">Lặp lại</string>
+    <string name="custom_interval_hint">Số ngày</string>
+    
+    <!-- Repeat options array -->
+    <string-array name="repeat_options">
+        <item>Không lặp lại</item>
+        <item>Hằng ngày</item>
+        <item>Hằng tuần</item>
+        <item>Hằng tháng</item>
+        <item>Hằng năm</item>
+        <item>Tùy chỉnh</item>
+    </string-array>
+    
+    <!-- Custom interval units -->
+    <string-array name="custom_units">
+        <item>ngày</item>
+        <item>tuần</item>
+        <item>tháng</item>
+        <item>năm</item>
+    </string-array>
+    
+    <!-- Weekdays short -->
+    <string-array name="weekdays_short">
+        <item>T2</item>
+        <item>T3</item>
+        <item>T4</item>
+        <item>T5</item>
+        <item>T6</item>
+        <item>T7</item>
+        <item>CN</item>
+    </string-array>
+    
+    <!-- Additional labels -->
+    <string name="select_weekdays">Chọn các ngày trong tuần:</string>
+    <string name="repeat_every">Lặp lại mỗi:</string>
+    <string name="on_days">Vào các ngày:</string>
+</resources>

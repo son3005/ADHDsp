@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== PRIMARY COLORS ==================== -->
+    <color name="primary">#7CB9FF</color>
+    <color name="primary_dark">#5A9FE8</color>
+    <color name="primary_light">#B3E0FF</color>
+    <color name="primary_variant">#5A9FE8</color>
+    <color name="on_primary">#FFFFFF</color>
+    
+    <!-- ==================== SECONDARY COLORS ==================== -->
+    <color name="secondary">#8B7FFF</color>
+    <color name="secondary_dark">#6B5FD8</color>
+    <color name="secondary_variant">#6B5FD8</color>
+    <color name="on_secondary">#FFFFFF</color>
+    
+    <!-- ==================== TEXT COLORS ==================== -->
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_disabled">#BDBDBD</color>
+    
+    <!-- ==================== URGENCY COLORS ==================== -->
+    <color name="urgency_critical">#F44336</color>
+    <color name="urgency_high">#FF9800</color>
+    <color name="urgency_medium">#FFC107</color>
+    <color name="urgency_low">#4CAF50</color>
+    <color name="urgency_overdue">#D32F2F</color>
+    
+    <!-- ==================== STATUS COLORS ==================== -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#FF6B9D</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- ==================== PRIORITY COLORS ==================== -->
+    <color name="priority_high">#F44336</color>
+    <color name="priority_medium">#FF9800</color>
+    <color name="priority_low">#4CAF50</color>
+    
+    <!-- ==================== BACKGROUND COLORS ==================== -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="on_background">#333333</color>
+    <color name="on_surface">#333333</color>
+    
+    <!-- ==================== LEVEL COLORS ==================== -->
+    <color name="level_1">#9E9E9E</color>
+    <color name="level_2">#8BC34A</color>
+    <color name="level_3">#4CAF50</color>
+    <color name="level_4">#00BCD4</color>
+    <color name="level_5">#2196F3</color>
+    <color name="level_6">#9C27B0</color>
+    <color name="level_7">#FF9800</color>
+    <color name="level_8">#FFD700</color>
+    
+    <!-- ==================== BASIC COLORS ==================== -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- ==================== LEGACY COMPATIBILITY ==================== -->
+    <!-- Keep these for backward compatibility with existing layouts -->
+    <color name="calming_blue">#7CB9FF</color>
+    <color name="soft_purple">#8B7FFF</color>
+    <color name="gentle_green">#66BB6A</color>
+    <color name="warm_amber">#FFB74D</color>
+    <color name="sunset_pink">#FF6B9D</color>
+    
+    <!-- ADHD Urgency colors (legacy - use urgency_* instead) -->
+    <color name="adhd_urgent_red">#F44336</color>
+    <color name="adhd_soon_orange">#FF9800</color>
+    <color name="adhd_coming_yellow">#FFC107</color>
+    <color name="adhd_plenty_green">#4CAF50</color>
+
+    <!-- Additional UI Colors -->
+    <color name="success_light">#D1FAE5</color>
+    <color name="divider_color">#E5E5E5</color>
+    <color name="background_light">#FAFAFA</color>
+</resources>
